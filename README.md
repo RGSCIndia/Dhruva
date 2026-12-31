@@ -9,28 +9,19 @@
 
 ## Install
 
-**Windows** (PowerShell)
+| System | Download | Works on |
+|---|---|---|
+| Windows | [DHRUVA_0.1.0_x64-setup.exe](https://github.com/RGSCIndia/dhruva/releases/download/v0.1.0/DHRUVA_0.1.0_x64-setup.exe) | 64-bit Windows |
+| macOS | [DHRUVA_0.1.0_universal.dmg](https://github.com/RGSCIndia/dhruva/releases/download/v0.1.0/DHRUVA_0.1.0_universal.dmg) | macOS 12 or later, Apple silicon and Intel |
+| Linux | [DHRUVA_0.1.0_amd64.deb](https://github.com/RGSCIndia/dhruva/releases/download/v0.1.0/DHRUVA_0.1.0_amd64.deb) | 64-bit Ubuntu 22.04, Debian 12 or later |
 
-```powershell
-irm https://github.com/RGSCIndia/dhruva/releases/latest/download/install.ps1 | iex
-```
+DHRUVA is not yet signed with a paid Apple or Microsoft certificate, so Windows and macOS show a warning the first time.
 
-**macOS and Linux** (Terminal)
+- **Windows:** open the file. If Windows says it protected your PC, click **More info**, then **Run anyway**.
+- **macOS:** open the file and drag DHRUVA to Applications. Open DHRUVA once and close the warning. Then go to **System Settings > Privacy & Security** and click **Open Anyway**.
+- **Linux:** open the file and click **Install**, or run `sudo apt install ./DHRUVA_0.1.0_amd64.deb` in the folder you downloaded it to.
 
-```sh
-curl -fsSL https://github.com/RGSCIndia/dhruva/releases/latest/download/install.sh | sh
-```
-
-You can also download an installer from the [latest release](https://github.com/RGSCIndia/dhruva/releases/latest): `.exe` for Windows, `.dmg` for macOS (Apple silicon and Intel), and `.deb` or `.AppImage` for 64-bit Linux.
-
-**Requirements:** 64-bit Windows, macOS 12 or later, or 64-bit Intel/AMD Linux such as Ubuntu 22.04, Debian 12 or later.
-
-DHRUVA is not yet signed with a paid Apple or Microsoft certificate, so a file downloaded in a browser shows a warning:
-
-- **Windows:** click **More info**, then **Run anyway**.
-- **macOS:** try to open DHRUVA once, then go to **System Settings > Privacy & Security** and click **Open Anyway**.
-
-Every release includes a `SHA256SUMS` file, so you can check a download before you open it.
+To check a download first, compare its SHA256 with the one in [SHA256SUMS](https://github.com/RGSCIndia/dhruva/releases/download/v0.1.0/SHA256SUMS).
 
 ## What it does
 
