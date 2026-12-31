@@ -11,9 +11,9 @@
 
 | System | Download | Works on |
 |---|---|---|
-| Windows | [DHRUVA_0.1.0_x64-setup.exe](https://github.com/RGSCIndia/dhruva/releases/download/v0.1.0/DHRUVA_0.1.0_x64-setup.exe) | 64-bit Windows |
-| macOS | [DHRUVA_0.1.0_universal.dmg](https://github.com/RGSCIndia/dhruva/releases/download/v0.1.0/DHRUVA_0.1.0_universal.dmg) | macOS 12 or later, Apple silicon and Intel |
-| Linux | [DHRUVA_0.1.0_amd64.deb](https://github.com/RGSCIndia/dhruva/releases/download/v0.1.0/DHRUVA_0.1.0_amd64.deb) | 64-bit Ubuntu 22.04, Debian 12 or later |
+| Windows | [DHRUVA_0.1.0_x64-setup.exe](https://github.com/RGSCIndia/dhruva/releases/latest/download/DHRUVA_0.1.0_x64-setup.exe) | 64-bit Windows |
+| macOS | [DHRUVA_0.1.0_universal.dmg](https://github.com/RGSCIndia/dhruva/releases/latest/download/DHRUVA_0.1.0_universal.dmg) | macOS 12 or later, Apple silicon and Intel |
+| Linux | [DHRUVA_0.1.0_amd64.deb](https://github.com/RGSCIndia/dhruva/releases/latest/download/DHRUVA_0.1.0_amd64.deb) | 64-bit Ubuntu 22.04, Debian 12 or later |
 
 DHRUVA is not yet signed with a paid Apple or Microsoft certificate, so Windows and macOS show a warning the first time.
 
@@ -21,7 +21,7 @@ DHRUVA is not yet signed with a paid Apple or Microsoft certificate, so Windows 
 - **macOS:** open the file and drag DHRUVA to Applications. Open DHRUVA once and close the warning. Then go to **System Settings > Privacy & Security** and click **Open Anyway**.
 - **Linux:** open the file and click **Install**, or run `sudo apt install ./DHRUVA_0.1.0_amd64.deb` in the folder you downloaded it to.
 
-To check a download first, compare its SHA256 with the one in [SHA256SUMS](https://github.com/RGSCIndia/dhruva/releases/download/v0.1.0/SHA256SUMS).
+To check a download first, compare its SHA256 with the one in [SHA256SUMS](https://github.com/RGSCIndia/dhruva/releases/latest/download/SHA256SUMS).
 
 ## What it does
 
