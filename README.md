@@ -23,6 +23,8 @@ curl -fsSL https://github.com/RGSCIndia/dhruva/releases/latest/download/install.
 
 You can also download an installer from the [latest release](https://github.com/RGSCIndia/dhruva/releases/latest): `.exe` for Windows, `.dmg` for macOS (Apple silicon and Intel), and `.deb` or `.AppImage` for 64-bit Linux.
 
+**Requirements:** 64-bit Windows, macOS 12 or later, or 64-bit Intel/AMD Linux such as Ubuntu 22.04, Debian 12 or later.
+
 DHRUVA is not yet signed with a paid Apple or Microsoft certificate, so a file downloaded in a browser shows a warning:
 
 - **Windows:** click **More info**, then **Run anyway**.
