@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="branding/dhruva-logo-white.svg">
-  <img alt="DHRUVA. A REGEL Product. Hash Calculation & Verification" src="branding/dhruva-logo-full-color.svg" width="460">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RGSCIndia/Dhruva/assets/dhruva-logo-white.svg">
+  <img alt="DHRUVA. A REGEL Product. Hash Calculation & Verification" src="https://raw.githubusercontent.com/RGSCIndia/Dhruva/assets/dhruva-logo-full-color.svg" width="460">
 </picture>
 
 # DHRUVA
